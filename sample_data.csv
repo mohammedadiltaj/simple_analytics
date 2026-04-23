@@ -1,0 +1,11 @@
+EmployeeID,FirstName,LastName,Department,JobTitle,Salary,HireDate,PerformanceScore,ProjectCount
+1001,John,Doe,Engineering,Software Engineer,95000,2021-03-15,4.2,5
+1002,Jane,Smith,Marketing,Marketing Manager,105000,2019-07-22,4.8,12
+1003,Michael,Johnson,Sales,Sales Representative,75000,2022-01-10,3.5,8
+1004,Emily,Davis,HR,HR Specialist,65000,2020-11-05,4.0,3
+1005,William,Brown,Engineering,Senior Developer,125000,2018-05-18,4.9,15
+1006,Jessica,Wilson,Finance,Financial Analyst,85000,2021-09-30,4.1,6
+1007,David,Taylor,Engineering,QA Engineer,80000,2022-06-12,3.8,4
+1008,Sarah,Anderson,Sales,Sales Manager,115000,2017-02-28,4.5,18
+1009,James,Thomas,Marketing,Content Strategist,72000,2023-01-15,4.3,7
+1010,Ashley,Jackson,Design,UX Designer,90000,2020-08-20,4.7,9
