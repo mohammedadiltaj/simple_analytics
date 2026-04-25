@@ -10,6 +10,7 @@ import re
 import matplotlib.pyplot as plt
 
 st.set_page_config(page_title="Data & Doc Analyzer Agent", page_icon="🤖", layout="wide")
+password="this_is_my_password"
 
 # Custom UI aesthetics according to system prompt instructions
 st.markdown("""
@@ -177,10 +178,10 @@ if prompt := st.chat_input("Ask a question about the uploaded document..."):
 
 # Clear Chat button
 if st.session_state.messages:
-    if st.button("Reset Analysis & Chat"):
-        st.session_state.messages = []
-        st.session_state.doc_context = None
-        st.session_state.doc_summary = None
-        st.session_state.chat_session = None
-        st.session_state.genai_client = None
-        st.rerun()
+if st.button("Reset Analysis & Chat"):
+    st.session_state.messages = []
+    st.session_state.doc_context = None
+    st.session_state.doc_summary = None
+    st.session_state.chat_session = None
+    st.session_state.genai_client = None
+    st.rerun()
